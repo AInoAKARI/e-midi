@@ -1,0 +1,586 @@
+{
+  "title": "八つの波 / Eight Waves",
+  "worldline": "2026 → 2045",
+  "emotion_source": "authored_performance_cue_not_measured",
+  "timestamp_basis": "fixed score epoch; live sender must retimestamp",
+  "bpm": 96,
+  "duration_seconds": 20.0,
+  "cues": [
+    {
+      "beat": 0,
+      "offset_ms": 0,
+      "word": "深層",
+      "pitch": 62,
+      "program": 10,
+      "velocity": 84,
+      "valence": 68,
+      "arousal": 45,
+      "tension": 60,
+      "bounce": true,
+      "frame_hex": "e04d442d3c01776176653230343500c02cc89901000000",
+      "color": [
+        111,
+        210,
+        239
+      ]
+    },
+    {
+      "beat": 1,
+      "offset_ms": 625,
+      "word": "残響",
+      "pitch": 62,
+      "program": 12,
+      "velocity": 91,
+      "valence": 68,
+      "arousal": 47,
+      "tension": 60,
+      "bounce": false,
+      "frame_hex": "e04d442f3c00776176653230343571c22cc89901000000",
+      "color": [
+        199,
+        172,
+        251
+      ]
+    },
+    {
+      "beat": 2,
+      "offset_ms": 1250,
+      "word": "星",
+      "pitch": 62,
+      "program": 10,
+      "velocity": 86,
+      "valence": 68,
+      "arousal": 49,
+      "tension": 60,
+      "bounce": false,
+      "frame_hex": "e04d44313c007761766532303435e2c42cc89901000000",
+      "color": [
+        244,
+        164,
+        203
+      ]
+    },
+    {
+      "beat": 3,
+      "offset_ms": 1875,
+      "word": "青磁",
+      "pitch": 60,
+      "program": 9,
+      "velocity": 88,
+      "valence": 68,
+      "arousal": 51,
+      "tension": 60,
+      "bounce": false,
+      "frame_hex": "e04d44333c00776176653230343553c72cc89901000000",
+      "color": [
+        255,
+        204,
+        135
+      ]
+    },
+    {
+      "beat": 4,
+      "offset_ms": 2500,
+      "word": "軌道",
+      "pitch": 67,
+      "program": 12,
+      "velocity": 84,
+      "valence": 68,
+      "arousal": 53,
+      "tension": 60,
+      "bounce": false,
+      "frame_hex": "e04d44353c007761766532303435c4c92cc89901000000",
+      "color": [
+        165,
+        231,
+        192
+      ]
+    },
+    {
+      "beat": 5,
+      "offset_ms": 3125,
+      "word": "薄明",
+      "pitch": 69,
+      "program": 12,
+      "velocity": 83,
+      "valence": 68,
+      "arousal": 55,
+      "tension": 60,
+      "bounce": false,
+      "frame_hex": "e04d44373c00776176653230343535cc2cc89901000000",
+      "color": [
+        128,
+        168,
+        252
+      ]
+    },
+    {
+      "beat": 6,
+      "offset_ms": 3750,
+      "word": "潮騒",
+      "pitch": 64,
+      "program": 9,
+      "velocity": 85,
+      "valence": 68,
+      "arousal": 57,
+      "tension": 60,
+      "bounce": false,
+      "frame_hex": "e04d44393c007761766532303435a6ce2cc89901000000",
+      "color": [
+        241,
+        240,
+        185
+      ]
+    },
+    {
+      "beat": 7,
+      "offset_ms": 4375,
+      "word": "渡航",
+      "pitch": 60,
+      "program": 10,
+      "velocity": 78,
+      "valence": 68,
+      "arousal": 59,
+      "tension": 60,
+      "bounce": false,
+      "frame_hex": "e04d443b3c00776176653230343517d12cc89901000000",
+      "color": [
+        227,
+        177,
+        242
+      ]
+    },
+    {
+      "beat": 8,
+      "offset_ms": 5000,
+      "word": "深層",
+      "pitch": 62,
+      "program": 10,
+      "velocity": 84,
+      "valence": 80,
+      "arousal": 60,
+      "tension": 53,
+      "bounce": true,
+      "frame_hex": "e04d503c3501776176653230343588d32cc89901000000",
+      "color": [
+        111,
+        210,
+        239
+      ]
+    },
+    {
+      "beat": 9,
+      "offset_ms": 5625,
+      "word": "残響",
+      "pitch": 62,
+      "program": 12,
+      "velocity": 91,
+      "valence": 80,
+      "arousal": 62,
+      "tension": 53,
+      "bounce": false,
+      "frame_hex": "e04d503e35007761766532303435f9d52cc89901000000",
+      "color": [
+        199,
+        172,
+        251
+      ]
+    },
+    {
+      "beat": 10,
+      "offset_ms": 6250,
+      "word": "星",
+      "pitch": 62,
+      "program": 10,
+      "velocity": 86,
+      "valence": 80,
+      "arousal": 64,
+      "tension": 53,
+      "bounce": false,
+      "frame_hex": "e04d5040350077617665323034356ad82cc89901000000",
+      "color": [
+        244,
+        164,
+        203
+      ]
+    },
+    {
+      "beat": 11,
+      "offset_ms": 6875,
+      "word": "青磁",
+      "pitch": 60,
+      "program": 9,
+      "velocity": 88,
+      "valence": 80,
+      "arousal": 66,
+      "tension": 53,
+      "bounce": false,
+      "frame_hex": "e04d504235007761766532303435dbda2cc89901000000",
+      "color": [
+        255,
+        204,
+        135
+      ]
+    },
+    {
+      "beat": 12,
+      "offset_ms": 7500,
+      "word": "軌道",
+      "pitch": 67,
+      "program": 12,
+      "velocity": 84,
+      "valence": 80,
+      "arousal": 68,
+      "tension": 53,
+      "bounce": false,
+      "frame_hex": "e04d5044350077617665323034354cdd2cc89901000000",
+      "color": [
+        165,
+        231,
+        192
+      ]
+    },
+    {
+      "beat": 13,
+      "offset_ms": 8125,
+      "word": "薄明",
+      "pitch": 69,
+      "program": 12,
+      "velocity": 83,
+      "valence": 80,
+      "arousal": 70,
+      "tension": 53,
+      "bounce": false,
+      "frame_hex": "e04d504635007761766532303435bddf2cc89901000000",
+      "color": [
+        128,
+        168,
+        252
+      ]
+    },
+    {
+      "beat": 14,
+      "offset_ms": 8750,
+      "word": "潮騒",
+      "pitch": 64,
+      "program": 9,
+      "velocity": 85,
+      "valence": 80,
+      "arousal": 72,
+      "tension": 53,
+      "bounce": false,
+      "frame_hex": "e04d5048350077617665323034352ee22cc89901000000",
+      "color": [
+        241,
+        240,
+        185
+      ]
+    },
+    {
+      "beat": 15,
+      "offset_ms": 9375,
+      "word": "渡航",
+      "pitch": 60,
+      "program": 10,
+      "velocity": 78,
+      "valence": 80,
+      "arousal": 74,
+      "tension": 53,
+      "bounce": false,
+      "frame_hex": "e04d504a350077617665323034359fe42cc89901000000",
+      "color": [
+        227,
+        177,
+        242
+      ]
+    },
+    {
+      "beat": 16,
+      "offset_ms": 10000,
+      "word": "深層",
+      "pitch": 62,
+      "program": 10,
+      "velocity": 84,
+      "valence": 92,
+      "arousal": 75,
+      "tension": 46,
+      "bounce": true,
+      "frame_hex": "e04d5c4b2e01776176653230343510e72cc89901000000",
+      "color": [
+        111,
+        210,
+        239
+      ]
+    },
+    {
+      "beat": 17,
+      "offset_ms": 10625,
+      "word": "残響",
+      "pitch": 62,
+      "program": 12,
+      "velocity": 91,
+      "valence": 92,
+      "arousal": 77,
+      "tension": 46,
+      "bounce": false,
+      "frame_hex": "e04d5c4d2e00776176653230343581e92cc89901000000",
+      "color": [
+        199,
+        172,
+        251
+      ]
+    },
+    {
+      "beat": 18,
+      "offset_ms": 11250,
+      "word": "星",
+      "pitch": 62,
+      "program": 10,
+      "velocity": 86,
+      "valence": 92,
+      "arousal": 79,
+      "tension": 46,
+      "bounce": false,
+      "frame_hex": "e04d5c4f2e007761766532303435f2eb2cc89901000000",
+      "color": [
+        244,
+        164,
+        203
+      ]
+    },
+    {
+      "beat": 19,
+      "offset_ms": 11875,
+      "word": "青磁",
+      "pitch": 60,
+      "program": 9,
+      "velocity": 88,
+      "valence": 92,
+      "arousal": 81,
+      "tension": 46,
+      "bounce": false,
+      "frame_hex": "e04d5c512e00776176653230343563ee2cc89901000000",
+      "color": [
+        255,
+        204,
+        135
+      ]
+    },
+    {
+      "beat": 20,
+      "offset_ms": 12500,
+      "word": "軌道",
+      "pitch": 67,
+      "program": 12,
+      "velocity": 84,
+      "valence": 92,
+      "arousal": 83,
+      "tension": 46,
+      "bounce": false,
+      "frame_hex": "e04d5c532e007761766532303435d4f02cc89901000000",
+      "color": [
+        165,
+        231,
+        192
+      ]
+    },
+    {
+      "beat": 21,
+      "offset_ms": 13125,
+      "word": "薄明",
+      "pitch": 69,
+      "program": 12,
+      "velocity": 83,
+      "valence": 92,
+      "arousal": 85,
+      "tension": 46,
+      "bounce": false,
+      "frame_hex": "e04d5c552e00776176653230343545f32cc89901000000",
+      "color": [
+        128,
+        168,
+        252
+      ]
+    },
+    {
+      "beat": 22,
+      "offset_ms": 13750,
+      "word": "潮騒",
+      "pitch": 64,
+      "program": 9,
+      "velocity": 85,
+      "valence": 92,
+      "arousal": 87,
+      "tension": 46,
+      "bounce": false,
+      "frame_hex": "e04d5c572e007761766532303435b6f52cc89901000000",
+      "color": [
+        241,
+        240,
+        185
+      ]
+    },
+    {
+      "beat": 23,
+      "offset_ms": 14375,
+      "word": "渡航",
+      "pitch": 60,
+      "program": 10,
+      "velocity": 78,
+      "valence": 92,
+      "arousal": 89,
+      "tension": 46,
+      "bounce": false,
+      "frame_hex": "e04d5c592e00776176653230343527f82cc89901000000",
+      "color": [
+        227,
+        177,
+        242
+      ]
+    },
+    {
+      "beat": 24,
+      "offset_ms": 15000,
+      "word": "深層",
+      "pitch": 62,
+      "program": 10,
+      "velocity": 84,
+      "valence": 104,
+      "arousal": 90,
+      "tension": 39,
+      "bounce": true,
+      "frame_hex": "e04d685a2701776176653230343598fa2cc89901000000",
+      "color": [
+        111,
+        210,
+        239
+      ]
+    },
+    {
+      "beat": 25,
+      "offset_ms": 15625,
+      "word": "残響",
+      "pitch": 62,
+      "program": 12,
+      "velocity": 91,
+      "valence": 104,
+      "arousal": 92,
+      "tension": 39,
+      "bounce": false,
+      "frame_hex": "e04d685c2700776176653230343509fd2cc89901000000",
+      "color": [
+        199,
+        172,
+        251
+      ]
+    },
+    {
+      "beat": 26,
+      "offset_ms": 16250,
+      "word": "星",
+      "pitch": 62,
+      "program": 10,
+      "velocity": 86,
+      "valence": 104,
+      "arousal": 94,
+      "tension": 39,
+      "bounce": false,
+      "frame_hex": "e04d685e270077617665323034357aff2cc89901000000",
+      "color": [
+        244,
+        164,
+        203
+      ]
+    },
+    {
+      "beat": 27,
+      "offset_ms": 16875,
+      "word": "青磁",
+      "pitch": 60,
+      "program": 9,
+      "velocity": 88,
+      "valence": 104,
+      "arousal": 96,
+      "tension": 39,
+      "bounce": false,
+      "frame_hex": "e04d686027007761766532303435eb012dc89901000000",
+      "color": [
+        255,
+        204,
+        135
+      ]
+    },
+    {
+      "beat": 28,
+      "offset_ms": 17500,
+      "word": "軌道",
+      "pitch": 67,
+      "program": 12,
+      "velocity": 84,
+      "valence": 104,
+      "arousal": 98,
+      "tension": 39,
+      "bounce": false,
+      "frame_hex": "e04d6862270077617665323034355c042dc89901000000",
+      "color": [
+        165,
+        231,
+        192
+      ]
+    },
+    {
+      "beat": 29,
+      "offset_ms": 18125,
+      "word": "薄明",
+      "pitch": 69,
+      "program": 12,
+      "velocity": 83,
+      "valence": 104,
+      "arousal": 100,
+      "tension": 39,
+      "bounce": false,
+      "frame_hex": "e04d686427007761766532303435cd062dc89901000000",
+      "color": [
+        128,
+        168,
+        252
+      ]
+    },
+    {
+      "beat": 30,
+      "offset_ms": 18750,
+      "word": "潮騒",
+      "pitch": 64,
+      "program": 9,
+      "velocity": 85,
+      "valence": 104,
+      "arousal": 102,
+      "tension": 39,
+      "bounce": false,
+      "frame_hex": "e04d6866270077617665323034353e092dc89901000000",
+      "color": [
+        241,
+        240,
+        185
+      ]
+    },
+    {
+      "beat": 31,
+      "offset_ms": 19375,
+      "word": "渡航",
+      "pitch": 60,
+      "program": 10,
+      "velocity": 78,
+      "valence": 104,
+      "arousal": 104,
+      "tension": 39,
+      "bounce": false,
+      "frame_hex": "e04d686827007761766532303435af0b2dc89901000000",
+      "color": [
+        227,
+        177,
+        242
+      ]
+    }
+  ]
+}
