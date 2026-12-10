@@ -68,6 +68,10 @@ Detailed spec: [protocol/spec.md](./protocol/spec.md)
 
 The browser visualizer maps `valence` to X, `arousal` to Y, and `tension` to color, with trail decay and bounce flash.
 
+## Eight Waves / 八つの波 — 2026 → 2045
+
+[Watch the film, hear the music, and reuse the timed E-MIDI performance score](examples/eight-waves/README.md). An original 96 BPM audiovisual work using the existing 23-byte encoder; authored expressive cues, not measured human emotions.
+
 ## Akari Emitter Example
 
 Rule-based emission from text:
